@@ -1,0 +1,5 @@
+Asset_ID,Asset_Name,IP_or_URL,Type,Owner,Trust_Boundary,Identities_Roles,Data_Classification,Likely_Attack_Surface,Scope_Status
+AST-01,OWASP Juice Shop Web App,http://127.0.0.1:3000,Web Application,D.V.S. Saaketh (Lab Owner),DMZ / Web Tier,Anonymous / Customer / Admin,PII / Credentials / Mock Payments,HTTP API / Auth / SQLi / XSS,In-Scope
+AST-02,Juice Shop SQLite Database,Local Container Storage,Database,D.V.S. Saaketh (Lab Owner),Internal Data Tier,App Service Account,Confidential (User Hashes / Orders),SQL Injection / Local File Read,In-Scope
+AST-03,Testing Workstation,127.0.0.1 (Localhost),Attacker OS,D.V.S. Saaketh,Tester Zone,Standard User / Root,Test Evidence & Logs,N/A (Testing Source),Out-of-Scope
+AST-04,Host OS & Local Wi-Fi Network,192.168.x.x / External,Host & Network,ISP / Third-Party,External / Untrusted,N/A,Personal & Third-Party Data,All External Interfaces,Out-of-Scope
